@@ -1,0 +1,11 @@
+{
+  "appId": "in.aslisamachar.news",
+  "appName": "AsliSamachar",
+  "webDir": "www",
+  "backgroundColor": "#c62828",
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": true
+    }
+  }
+}
